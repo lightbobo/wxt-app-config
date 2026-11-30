@@ -1,0 +1,8 @@
+{
+  "wxt": {
+    "version": 1,
+    "api_list": [
+      "https://gwapi.getchat.live"
+    ]
+  }
+}
